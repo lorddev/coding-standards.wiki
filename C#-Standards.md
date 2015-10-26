@@ -26,7 +26,7 @@ In many projects, _style guides_ and _coding standards_ are synonymous. In the C
 
 ## Code Formatting
 1. Always use curly braces for conditional statements. Never take the one-liner shortcut, or the one subline shortcut, as they are both vague.
-2. Avoid ternary operators unless the statements are very short and easily readable, e.g.
+2. Avoid very long ternary operators that use multiple lines. Statements are very short and easily readable, e.g.
 
     ```c#
     // This is ok.
