@@ -3,6 +3,7 @@
 
 ## Standards
 - [[C# Standards]]
+- [[Use IDisposable Correctly]]
 
 ## Practices
 - [[Best Practices]]
