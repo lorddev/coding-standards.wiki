@@ -3,7 +3,8 @@ In the last 8 years since the introduction of Ajax, I have witnessed an massive 
 
 ## Treat Your Functions Like Objects
 JSON provides a nice bridge for understanding JavaScript code blocks in an object-oriented manner. Just as we avoid repeating code and multiple classes per file in our C# code, we should do the same with our JavaScript. Functions nested inside other functions can become private methods. They can be exposed as public methods using the `this` keyword, e.g.
-    ```javascript
+
+```javascript
     function OrientedObject(newId) {
         var _id = newId;
         this.publicMethod = function() {
@@ -13,7 +14,8 @@ JSON provides a nice bridge for understanding JavaScript code blocks in an objec
     
     var oriented = new OrientedObject(123);
     alert(oriented.publicMethod());
-    ```
+```
+
 ## Import your references
 The `$.cachedScript()` example in [jQuery’s documentation](http://api.jquery.com/jQuery.getScript/) is a great example of how we can make sure our code dependencies are loaded at the top of a file, just as we do so in our C# code.
 
@@ -22,7 +24,8 @@ The `$.cachedScript()` example in [jQuery’s documentation](http://api.jquery.c
 See [this article](http://addyosmani.com/blog/essential-js-namespacing/) on JavaScript namespacing.
 
 Make use of jQuery's `extend()` function to extend your classes.
-    ```javascript
+
+```javascript
     var company = company || {};
     $.extend(true, company, {
         product: {
@@ -35,7 +38,8 @@ Make use of jQuery's `extend()` function to extend your classes.
     
     var obj = new company.product.MyObject("hello");
     obj.showMe();
-    ```
+```
+
 ## Make jQuery play nice with ASP.NET IDs
 It seems every year or so, Microsoft decides to arbitrarily change their naming conventions for server-side controls as generated on the client-side. It used to be `parentControl_childControl`, and then it turned into something crazy with dollar signs and numbers, breaking any client-side code you may have used to reference controls by fully-qualified ID.
 
